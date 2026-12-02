@@ -11,3 +11,7 @@ elif vendas >= 500:
         print(f"vc recebera o bonus {vendas}")
 else:
         print(f"vc teve um valor de vendas equivalente a {vendas}, voce nao bateu nenhuma meta")
+
+
+print("texte")
+print("texte_2")
